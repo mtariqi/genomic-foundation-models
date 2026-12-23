@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : genomic-foundation-models
+# File        : 01_dna_foundation_model.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Project 1: DNA Sequence Foundation Model (DNABERT-style)
 =========================================================

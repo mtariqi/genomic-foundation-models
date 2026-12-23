@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : genomic-foundation-models
+# File        : 03_variant_effect_predictor.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Project 3: Genomic Variant Effect Predictor (VEP)
 ==================================================
