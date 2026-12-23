@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : genomic-foundation-models
+# File        : 02_scrna_classifier.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Project 2: Single-Cell RNA-seq Deep Learning Cell Type Classifier
 =================================================================
